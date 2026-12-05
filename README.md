@@ -8,7 +8,7 @@ A full-stack, real-time project management and team collaboration platform built
 
 | Desktop View | Mobile View |
 | :---: | :---: |
-| <img src="./screenshots/desktop-preview.png" alt="Desktop Workspace Preview" width="600" /> | <img src="./screenshots/mobile-preview.png" alt="Mobile Workspace Preview" width="240" /> |
+| <img src="./screenshots/desktop-preview.jpeg" alt="Desktop Workspace Preview" width="600" /> | <img src="./screenshots/mobile-preview.jpeg" alt="Mobile Workspace Preview" width="240" /> |
 
 ---
 
