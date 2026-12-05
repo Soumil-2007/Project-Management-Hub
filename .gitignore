@@ -1,0 +1,13 @@
+# Node & Frontend
+node_modules/
+dist/
+.env
+.env.local
+
+# .NET & Visual Studio
+bin/
+obj/
+.vs/
+.vscode/
+appsettings.Development.json
+
